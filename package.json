@@ -8,5 +8,8 @@
   ],
   "dependencies": {
     "prettier": "^2.8.4"
+  },
+  "scripts": {
+    "auth": "npx --registry https://registry.npmjs.org google-artifactregistry-auth --project=favorited --repository=npm --location=us --repo-config"
   }
 }
